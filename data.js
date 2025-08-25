@@ -22,7 +22,7 @@ const transactionData = [
         type: 'income',
         category: '直播打赏',
         description: '1.5版本首播',
-        amount: 210,
+        amount: 420,
         details: '7位舰长'
     },
     {
@@ -72,6 +72,14 @@ const transactionData = [
         description: '在舰舰长',
         amount: 420,
         details: '7位舰长'
+    },
+    {
+        date: '2025-8',
+        type: 'income',
+        category: '直播打赏',
+        description: '提督',
+        amount: 950,
+        details: '1位提督'
     },
     {
         date: '2025-8',
@@ -232,3 +240,4 @@ const monthlyTrends = [
 window.transactionData = transactionData;
 window.categoryStats = categoryStats;
 window.monthlyTrends = monthlyTrends;
+
