@@ -2,7 +2,7 @@
 const transactionData = [
     // 收入记录
     {
-        date: '2024-11',
+        date: '2024-11-01',
         type: 'income',
         category: '直播打赏',
         description: '首播',
@@ -10,7 +10,7 @@ const transactionData = [
         details: '5位舰长'
     },
     {
-        date: '2024-12',
+        date: '2024-12-01',
         type: 'income',
         category: '直播打赏',
         description: '在舰舰长',
@@ -18,7 +18,7 @@ const transactionData = [
         details: '2位舰长'
     },
     {
-        date: '2025-1',
+        date: '2025-01-01',
         type: 'income',
         category: '直播打赏',
         description: '1.5版本首播',
@@ -26,7 +26,7 @@ const transactionData = [
         details: '7位舰长'
     },
     {
-        date: '2025-2',
+        date: '2025-02-01',
         type: 'income',
         category: '直播打赏',
         description: '在舰舰长',
@@ -34,7 +34,7 @@ const transactionData = [
         details: '2位舰长'
     },
     {
-        date: '2025-3',
+        date: '2025-03-01',
         type: 'income',
         category: '直播打赏',
         description: '在舰舰长',
@@ -42,7 +42,7 @@ const transactionData = [
         details: '1位舰长'
     },
     {
-        date: '2025-4',
+        date: '2025-04-01',
         type: 'income',
         category: '直播打赏',
         description: '在舰舰长',
@@ -50,7 +50,7 @@ const transactionData = [
         details: '1位舰长'
     },
     {
-        date: '2025-6',
+        date: '2025-06-01',
         type: 'income',
         category: '直播打赏',
         description: '在舰舰长',
@@ -58,7 +58,7 @@ const transactionData = [
         details: '2位舰长'
     },
     {
-        date: '2025-7',
+        date: '2025-07-01',
         type: 'income',
         category: '直播打赏',
         description: '在舰舰长',
@@ -66,7 +66,7 @@ const transactionData = [
         details: '3位舰长'
     },
     {
-        date: '2025-8',
+        date: '2025-08-01',
         type: 'income',
         category: '直播打赏',
         description: '在舰舰长',
@@ -74,7 +74,7 @@ const transactionData = [
         details: '7位舰长'
     },
     {
-        date: '2025-8',
+        date: '2025-08-01',
         type: 'income',
         category: '直播打赏',
         description: '提督',
@@ -82,7 +82,7 @@ const transactionData = [
         details: '1位提督'
     },
     {
-        date: '2025-8',
+        date: '2025-08-01',
         type: 'income',
         category: '直播打赏',
         description: '直播礼物',
@@ -90,7 +90,7 @@ const transactionData = [
         details: '开播至今，礼物约700元'
     },
     {
-        date: '2025-7',
+        date: '2025-07-01',
         type: 'income',
         category: '充电收入',
         description: '在舰舰长',
@@ -100,7 +100,7 @@ const transactionData = [
     
     // 支出记录
     {
-        date: '2024-12',
+        date: '2024-12-01',
         type: 'expense',
         category: '其他支出',
         description: '素材',
@@ -108,7 +108,7 @@ const transactionData = [
         details: '1.0形象vroid(3d)制作素材购买'
     },
     {
-        date: '2024-12',
+        date: '2024-12-01',
         type: 'expense',
         category: '其他支出',
         description: '舰礼',
@@ -116,7 +116,7 @@ const transactionData = [
         details: '舰礼 - 5瓶葡萄酒（bernkastel雷司令、莫斯卡托等）'
     },
     {
-        date: '2025-01',
+        date: '2025-01-01',
         type: 'expense',
         category: '其他支出',
         description: '舰礼',
@@ -124,7 +124,7 @@ const transactionData = [
         details: '舰礼 - 2瓶烈酒（帝王12年、轩尼诗xo小瓶装等）'
     },
     {
-        date: '2025-1',
+        date: '2025-01-01',
         type: 'expense',
         category: '约稿支出',
         description: '约稿',
@@ -132,7 +132,7 @@ const transactionData = [
         details: '1.5版本形象表情包'
     },
     {
-        date: '2025-1',
+        date: '2025-01-01',
         type: 'expense',
         category: '约稿支出',
         description: '约稿',
@@ -140,7 +140,7 @@ const transactionData = [
         details: '1.5版本形象live2D+建模'
     },
     {
-        date: '2025-02',
+        date: '2025-02-01',
         type: 'expense',
         category: '比赛奖金',
         description: '芙芙杯1.0比赛奖金发放',
@@ -148,7 +148,7 @@ const transactionData = [
         details: '冠军168 亚军88 季军66元 殿军23.33元'
     },
     {
-        date: '2025-05',
+        date: '2025-05-01',
         type: 'expense',
         category: '比赛奖金',
         description: '芙芙杯2.0比赛奖金发放',
@@ -156,7 +156,7 @@ const transactionData = [
         details: '冠军168 亚军88 季军66元 殿军23.33元'
     },
     {
-        date: '2025-02',
+        date: '2025-02-01',
         type: 'expense',
         category: '约稿支出',
         description: '约稿',
@@ -172,7 +172,7 @@ const transactionData = [
         details: '投稿封面制作费用'
     },
     {
-        date: '2025-08',
+        date: '2025-08-01',
         type: 'expense',
         category: '约稿支出',
         description: '约稿',
@@ -180,7 +180,7 @@ const transactionData = [
         details: 'live2d建模费用'
     },
     {
-        date: '2025-08',
+        date: '2025-08-01',
         type: 'expense',
         category: '约稿支出',
         description: '约稿',
@@ -210,7 +210,31 @@ const transactionData = [
         description: '舰礼平均支出50元/人',
         amount: -1000,
         details: '开播至今，包括立牌、钥匙扣、色纸、手工信等制作物料成本和运损补发成本'
-    }
+    },
+    {
+        date: '2025-09-01',
+        type: 'income',
+        category: '2.0首播收入',
+        description: '包含所有收入类型',
+        amount: 2400,
+        details: '21位舰长，礼物等收入'
+    },
+    {
+        date: '2025-09-01',
+        type: 'expense',
+        category: '综合约稿等支出',
+        description: '2.0手书、UI、等成本',
+        amount: -1200,
+        details: '2.0手书、UI'
+    },    
+    {
+        date: '2025-09-01',
+        type: 'expense',
+        category: '2.0舰礼支出',
+        description: '2.0手书、UI、等成本',
+        amount: -840,
+        details: '21份吧唧+特殊工艺镭射票'
+    },    
 ];
 
 // 分类统计
@@ -240,4 +264,5 @@ const monthlyTrends = [
 window.transactionData = transactionData;
 window.categoryStats = categoryStats;
 window.monthlyTrends = monthlyTrends;
+
 
