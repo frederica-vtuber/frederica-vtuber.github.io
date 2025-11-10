@@ -220,6 +220,14 @@ const transactionData = [
         details: '21位舰长，礼物等收入'
     },
     {
+        date: '2025-10-01',
+        type: 'income',
+        category: '10月3位舰长',
+        description: '包含所有收入类型',
+        amount: 240,
+        details: '3位舰长，礼物等收入'
+    },
+    {
         date: '2025-09-01',
         type: 'expense',
         category: '综合约稿等支出',
@@ -235,6 +243,14 @@ const transactionData = [
         amount: -840,
         details: '21份吧唧+特殊工艺镭射票'
     },    
+    {
+        date: '2025-09-01',
+        type: 'expense',
+        category: '3D化建模支出',
+        description: '3D化建模 blender 动捕设备',
+        amount: -15000,
+        details: '3d建模动捕'
+    },  
 ];
 
 // 分类统计
@@ -264,5 +280,6 @@ const monthlyTrends = [
 window.transactionData = transactionData;
 window.categoryStats = categoryStats;
 window.monthlyTrends = monthlyTrends;
+
 
 
